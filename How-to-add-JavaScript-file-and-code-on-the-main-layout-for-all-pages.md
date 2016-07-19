@@ -38,6 +38,6 @@ Therefore, if you needed to add multiple files (example, a jQuery plugins etc) y
 
 3. Once completed, just add the line similar to DMGAsset to the main layout
     
-     `dmstr\web\AdminLteAsset::register($this);`
-     `common\assets\DmgAsset::register($this);`
-     `common\assets\MyAsset::register($this);`
+      dmstr\web\AdminLteAsset::register($this);
+      common\assets\DmgAsset::register($this);
+      common\assets\MyAsset::register($this);
