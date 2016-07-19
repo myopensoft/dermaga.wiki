@@ -13,28 +13,28 @@ Therefore, if you needed to add multiple files (example, a jQuery plugins etc) y
 
 2. Add the codes to the asset file (example to be used in backend layout):
     
-     `<?php`
+     <?php
 
-     `namespace common\assets;`
+     namespace common\assets;
 
-     `use yii\web\AssetBundle;`
+     use yii\web\AssetBundle;
 
-     `class MyAsset extends AssetBundle`
-     `{`
-         `public $sourcePath = '@web/admin/js';`
-         `public $css = [`
-             `'myplugin/myplugin.css'`
-         `];`
-         `public $js = [`
-             `'myplugin/myplugin.min.js'`
-         `];`
-         `public $depends = [`
-             `'rmrevin\yii\fontawesome\AssetBundle',`
-             `'yii\web\YiiAsset',`
-             `'yii\bootstrap\BootstrapAsset',`
-             `'yii\bootstrap\BootstrapPluginAsset',`
-         `];`
-     `}`
+     class MyAsset extends AssetBundle
+     {
+          public $sourcePath = '@web/admin/js';
+          public $css = [
+             `'myplugin/myplugin.css'
+          ];
+          public $js = [
+              'myplugin/myplugin.min.js'
+          ];
+          public $depends = [
+              'rmrevin\yii\fontawesome\AssetBundle',
+              'yii\web\YiiAsset',
+              'yii\bootstrap\BootstrapAsset',
+              'yii\bootstrap\BootstrapPluginAsset',
+          ];
+     }
 
 3. Once completed, just add the line similar to DMGAsset to the main layout
     
