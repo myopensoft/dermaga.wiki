@@ -1,8 +1,8 @@
 ## Adding JavaScript file on main layout
 
 If you look in dermaga's backend main layout page (backend/views/layout/main.php) you'll find these lines (near line number 25):
-    dmstr\web\AdminLteAsset::register($this);
-    common\assets\DmgAsset::register($this);
+     dmstr\web\AdminLteAsset::register($this);
+     common\assets\DmgAsset::register($this);
 
 The first line refer to the assets to be registered on the page from the AdminLTE theme. The second line, DMGAsset is a customized assets for AdminLTE plugins specifically made for dermaga.
 
