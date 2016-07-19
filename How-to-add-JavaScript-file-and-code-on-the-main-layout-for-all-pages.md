@@ -2,8 +2,8 @@
 
 If you look in dermaga's backend main layout page (backend/views/layout/main.php) you'll find these lines (near line number 25):
 
-     `dmstr\web\AdminLteAsset::register($this);`
-     `common\assets\DmgAsset::register($this);`
+     dmstr\web\AdminLteAsset::register($this);
+     common\assets\DmgAsset::register($this);
 
 The first line refer to the assets to be registered on the page from the AdminLTE theme. The second line, DMGAsset is a customized assets for AdminLTE plugins specifically made for dermaga.
 
@@ -12,6 +12,7 @@ Therefore, if you needed to add multiple files (example, a jQuery plugins etc) y
 1. Add an asset file in common/assets folder, for example: MyAsset.php
 
 2. Add the codes to the asset file (example to be used in backend layout):
+    
     <?php
 
     namespace common\assets;
@@ -34,7 +35,9 @@ Therefore, if you needed to add multiple files (example, a jQuery plugins etc) y
             'yii\bootstrap\BootstrapPluginAsset',
         ];
     }
+
 3. Once completed, just add the line similar to DMGAsset to the main layout
+    
     dmstr\web\AdminLteAsset::register($this);
     common\assets\DmgAsset::register($this);
     **common\assets\MyAsset::register($this);**
