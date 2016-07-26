@@ -3,3 +3,5 @@ Welcome to the dermaga wiki!
 [How to add JavaScript file and code on a single page.](https://github.com/myopensoft/dermaga/wiki/How-to-add-JavaScript-file-and-code-on-a-single-page)
 
 [How to add multiple assets (JavaScript, CSS etc) on the main layout.](https://github.com/myopensoft/dermaga/wiki/How-to-add-multiple-assets-(JavaScript,-CSS-etc)-on-the-main-layout)
+
+[How to add ElFinder for CKEditor](https://github.com/myopensoft/dermaga/wiki/How-to-add-ElFinder-for-CKEditor)
