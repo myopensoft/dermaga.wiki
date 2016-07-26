@@ -8,7 +8,7 @@ Step 1. Ensure that both CKEditor & ElFinder are included in the composer.json u
 "mihaildev/yii2-elfinder": "*",
 ```
 
-Step 2. Add the following to main configuration file (example: backend/config/main.php in same level as 'component' and 'params')
+Step 2. Add the following to main configuration file (example: backend/config/main.php in same level as 'components' and 'params')
 ```
 'controllerMap' => [
     'elfinder' => [
