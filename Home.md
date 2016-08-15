@@ -1,6 +1,6 @@
 Welcome to the dermaga wiki!
 
-[Nginx COnfiguration](https://github.com/myopensoft/dermaga/wiki/Nginx-configuration)
+[Nginx Configuration](https://github.com/myopensoft/dermaga/wiki/Nginx-configuration)
 
 How to change theme (coming soon!)
 
