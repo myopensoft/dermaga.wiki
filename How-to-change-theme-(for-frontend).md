@@ -1,6 +1,6 @@
 ##Changing Frontend Theme
 In order to change theme, we need to add a theme folder with all necessary files. Example if we have a **jQuery** and **bootstrap** dependent theme with the following files:
-
+```
 mytheme/
    |__ css/
    |     |__ style.css
@@ -11,7 +11,7 @@ mytheme/
    |__ img/
          |__ image1.png
          |__ image2.jpg
-
+```
 
 Create a new folder frontend/themes/, place the mytheme folder (with all the files) into that folder. Then create a new file in frontend/assets, MythemeAsset.php with the following codes:
 ```
