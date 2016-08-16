@@ -34,7 +34,7 @@ server {
 }
 ```
 
-You can you the following config for fastcgi configuration and make sure to save in in /etc/nginx/fastcgi.conf
+You can use the following for fastcgi configuration and make sure to save it in /etc/nginx/fastcgi.conf
 ```
 fastcgi_pass   127.0.0.1:9000;
 fastcgi_index  index.php;
