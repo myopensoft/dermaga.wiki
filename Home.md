@@ -2,7 +2,9 @@ Welcome to the dermaga wiki!
 
 [Nginx Configuration](https://github.com/myopensoft/dermaga/wiki/Nginx-configuration)
 
-How to change theme (coming soon!)
+[How to change theme (for frontend)](https://github.com/myopensoft/dermaga/wiki/How-to-change-theme-(for-frontend))
+
+How to change theme (for backend) - coming soon!
 
 [How to add JavaScript file and code on a single page.](https://github.com/myopensoft/dermaga/wiki/How-to-add-JavaScript-file-and-code-on-a-single-page)
 
