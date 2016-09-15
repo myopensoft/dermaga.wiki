@@ -1,5 +1,5 @@
 ### Preliminary Steps
-* Ensure you have set @approot alias in common/config/main.php
+* Ensure you have set @approot alias in **common/config/main.php**
 ```
 Yii::setAlias('@approot', realpath(dirname(__FILE__).'/../../'));
 ```
@@ -7,11 +7,11 @@ Yii::setAlias('@approot', realpath(dirname(__FILE__).'/../../'));
 
 * Always write your labels with ```Yii::t()``` for example, ```Yii::t('app', 'ID')```
 * Remember to tick **Enable I18N** when generating Model using Gii
-* Set default language in common/config/main.php before ```component``` array
+* Set default language in **common/config/main.php** BEFORE ```component``` array
 ```
 'language'=>'en',
 ```
-* While still in common/config/main.php inside ```component``` array add the following:
+* While still in **common/config/main.php**, INSIDE ```component``` array, add the following:
 ```
 'components' => [
     ...
