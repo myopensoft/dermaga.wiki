@@ -13,17 +13,21 @@ Yii::setAlias('@approot', realpath(dirname(__FILE__).'/../../'));
 ```
 * While still in common/config/main.php inside ```component``` array add the following:
 ```
-'i18n' => [
-    'translations' => [
-        'app*' => [
-            'class' => 'yii\i18n\PhpMessageSource',
-            'basePath' => '@approot/messages',
-        ],
-        'yii*' => [
-            'class' => 'yii\i18n\PhpMessageSource',
-            'basePath' => '@approot/messages',
+'components' => [
+    ...
+    'i18n' => [
+        'translations' => [
+            'app*' => [
+                'class' => 'yii\i18n\PhpMessageSource',
+                'basePath' => '@approot/messages',
+            ],
+            'yii*' => [
+                'class' => 'yii\i18n\PhpMessageSource',
+                'basePath' => '@approot/messages',
+            ],
         ],
     ],
+    ...
 ],
 ```
 * Create a folder name messages at dermaga root
