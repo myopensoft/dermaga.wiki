@@ -11,3 +11,5 @@ Welcome to the dermaga wiki!
 5. [How to add multiple assets (JavaScript, CSS etc) on the main layout.](https://github.com/myopensoft/dermaga/wiki/How-to-add-multiple-assets-(JavaScript,-CSS-etc)-on-the-main-layout)
 
 6. [How to add ElFinder for CKEditor](https://github.com/myopensoft/dermaga/wiki/How-to-add-ElFinder-for-CKEditor)
+
+7. [How to implement i18n (Internationalization)](https://github.com/myopensoft/dermaga/wiki/How-to-implement-i18n-(Internationalization))
