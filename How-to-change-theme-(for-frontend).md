@@ -1,4 +1,4 @@
-##Changing Frontend Theme
+## Changing Frontend Theme
 In order to change theme, we need to add a theme folder with all necessary files. Example if we have a **jQuery** and **bootstrap** dependent theme with the following files:
 ```
 mytheme/
